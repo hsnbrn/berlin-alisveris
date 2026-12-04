@@ -61,16 +61,16 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /adieresis /Adieresis /Eacute] >> /ToUnicode 3 0 R >>
 endobj
 6 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 399 414 413] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 399 414 413] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&mode=transit) >> >>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 385 414 399] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 385 414 399] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&mode=walking) >> >>
 endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 371 414 385] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 371 414 385] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&mode=walking) >> >>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 357 414 371] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 357 414 371] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&mode=transit) >> >>
 endobj
 10 0 obj
 << /Length 2039 >>
@@ -103,25 +103,25 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 10 0 R /Annots [6 0 R 7 0 R 8 0 R 9 0 R] >>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 343 414 357] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 343 414 357] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/search?query=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin) >> >>
 endobj
 13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 329 414 343] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 329 414 343] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/search?query=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin) >> >>
 endobj
 14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 315 414 329] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 315 414 329] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/search?query=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin) >> >>
 endobj
 15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 301 414 315] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 301 414 315] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&mode=transit) >> >>
 endobj
 16 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 287 414 301] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 287 414 301] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&mode=walking) >> >>
 endobj
 17 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 273 414 287] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 273 414 287] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&mode=walking) >> >>
 endobj
 18 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 259 414 273] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 259 414 273] /Border [0 0 0] /A << /S /URI /URI (https://maps.apple.com/directions?source=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&mode=transit) >> >>
 endobj
 19 0 obj
 << /Type /Annot /Subtype /Link /Rect [26 245 414 259] /Border [0 0 0] /A << /S /URI /URI (https://dasschloss.de/shops/tk-maxx/) >> >>
@@ -188,27 +188,27 @@ xref
 0000000850 00000 n 
 0000001293 00000 n 
 0000001741 00000 n 
-0000002073 00000 n 
-0000002374 00000 n 
-0000002678 00000 n 
-0000003013 00000 n 
-0000005104 00000 n 
-0000005276 00000 n 
-0000005492 00000 n 
-0000005710 00000 n 
-0000005929 00000 n 
-0000006262 00000 n 
-0000006564 00000 n 
-0000006869 00000 n 
-0000007205 00000 n 
-0000007355 00000 n 
-0000007542 00000 n 
-0000007700 00000 n 
-0000007868 00000 n 
-0000008033 00000 n 
-0000011273 00000 n 
+0000002062 00000 n 
+0000002352 00000 n 
+0000002645 00000 n 
+0000002969 00000 n 
+0000005060 00000 n 
+0000005232 00000 n 
+0000005436 00000 n 
+0000005642 00000 n 
+0000005849 00000 n 
+0000006171 00000 n 
+0000006462 00000 n 
+0000006756 00000 n 
+0000007081 00000 n 
+0000007231 00000 n 
+0000007418 00000 n 
+0000007576 00000 n 
+0000007744 00000 n 
+0000007909 00000 n 
+0000011149 00000 n 
 trailer
 << /Size 26 /Root 1 0 R >>
 startxref
-11505
+11381
 %%EOF
