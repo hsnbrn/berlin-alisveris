@@ -3,16 +3,16 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 11 /Kids [9 0 R 12 0 R 15 0 R 20 0 R 24 0 R 29 0 R 33 0 R 37 0 R 41 0 R 43 0 R 46 0 R] >>
+<< /Type /Pages /Count 11 /Kids [8 0 R 11 0 R 16 0 R 20 0 R 29 0 R 37 0 R 52 0 R 56 0 R 60 0 R 62 0 R 66 0 R] >>
 endobj
 3 0 obj
-<< /Length 730 >>
+<< /Length 676 >>
 stream
 /CIDInit /ProcSet findresource begin
 12 dict begin
 begincmap
 /CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
-/CMapName /CustomTurkish def
+/CMapName /Turkish def
 /CMapType 2 def
 1 begincodespacerange
 <00> <FF>
@@ -20,7 +20,7 @@ endcodespacerange
 1 beginbfrange
 <20> <7E> <0020>
 endbfrange
-31 beginbfchar
+27 beginbfchar
 <80> <00c7>
 <81> <011e>
 <82> <0130>
@@ -35,23 +35,19 @@ endbfrange
 <8b> <00fc>
 <8c> <00df>
 <8d> <00e9>
-<8e> <00e8>
-<8f> <20ac>
-<90> <2013>
-<91> <2014>
-<92> <2018>
-<93> <2019>
-<94> <201c>
-<95> <201d>
-<96> <00d7>
-<97> <2022>
-<98> <2026>
-<99> <00e1>
-<9a> <00f3>
-<9b> <00e4>
-<9c> <00c4>
-<9d> <00c9>
-<9e> <00ea>
+<8e> <20ac>
+<8f> <2013>
+<90> <2014>
+<91> <2018>
+<92> <2019>
+<93> <201c>
+<94> <201d>
+<95> <00d7>
+<96> <2022>
+<97> <2026>
+<98> <00e4>
+<99> <00c4>
+<9a> <00c9>
 endbfchar
 endcmap
 CMapName currentdict /CMap defineresource pop
@@ -59,522 +55,585 @@ end end
 endstream
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /egrave /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /aacute /oacute /adieresis /Adieresis /Eacute /ecircumflex] >> /ToUnicode 3 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /adieresis /Adieresis /Eacute] >> /ToUnicode 3 0 R >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /egrave /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /aacute /oacute /adieresis /Adieresis /Eacute /ecircumflex] >> /ToUnicode 3 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /adieresis /Adieresis /Eacute] >> /ToUnicode 3 0 R >>
 endobj
 6 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 402 164 416] /Border [0 0 0] /A << /S /URI /URI (https://hsnbrn.github.io/berlin-alisveris/rehber-steglitz.html) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 294 414 308] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin) >> >>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 386 122 400] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%20Schlo%C3%9Fstra%C3%9Fe%2034%20Berlin&travelmode=transit) >> >>
+<< /Length 2103 >>
+stream
+0.97 0.96 0.93 rg 0 0 440 700 re f
+0.09 0.30 0.25 rg 0 588 440 112 re f
+0.82 0.67 0.35 rg 0 584 440 4 re f
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (U\206u\212 ve konaklama) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Kesinle\212en rezervasyonlar \226 yerel saatler) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (07 ARALIK / PAZARTES\202) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 542 Tm (AJet VF57 ? Basic / U Class) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (11:35 SAW > 12:40 BER) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (Direkt ? 3 saat 5 dakika) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 500 Tm (Bilette kabin ve u\206ak alt\210 bagaj\210 yok.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 479 Tm (09 ARALIK / \200AR\204AMBA) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (AJet VF60 ? ECOJET) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 444 Tm (17:05 BER > 22:05 SAW) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 430 Tm (Direkt ? 3 saat) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 416 Tm (8 kg kabin \(55 \225 40 \225 23 cm\) + 25 kg u\206ak alt\210.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 395 Tm (easyHotel Berlin Hackescher Markt) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 381 Tm (Rosenthaler Stra\214e 69, 10119 Berlin. Standard Double Room, 1) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 367 Tm (ki\212i, 2) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 353 Tm (gece. Giri\212 7 Aral\210k 15:00; \206\210k\210\212 9 Aral\210k 11:00 \(otel saatlerini) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 339 Tm (teyit et\).) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 318 Tm (\203denen: 108 \216 ? \212ehir vergisi dahil ? iadesiz.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 297 Tm (Otelin haritadaki konumu >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (1) Tj ET
+endstream
 endobj
 8 0 obj
-<< /Length 1992 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (GUNCEL DURUM) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Kategorili Berlin seyahat plan\210) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Web s\213r\213m\213 \227 ki\212isel rezervasyon kodlar\210 \206\210kar\210ld\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Son kararlar: eczane 2 kutuyu 9 Aral\210k i\206in sipari\212 ediyor; \211n) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (\211deme yok, teslimde \211deme. Kart kabul\213 hen\213z teyitsiz.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (Salomon, mont ve \206anta i\206in ana al\210\212veri\212 b\211lgesi art\210k Steglitz:) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (\211nce TK Maxx \(Schlo\214stra\214e 34\), sonra SportScheck \(10\) ve) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 501 Tm (gerekirse Globetrotter \(20\). CAMP4 \211nceki plan\210n bir par\206as\210d\210r,) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 487 Tm (art\210k \211ncelik de\207il.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 467 Tm (Mac mini dock ve parf\213m yaln\210zca fiyat uygunsa; eczane ile ayn\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 453 Tm (AVM\223de MediaMarkt ve Douglas\223a bak\210labilir. Fender Jazz Bass) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 439 Tm (telleri i\206in Concert Idee stok teyitsiz. G\213ncel ula\212\210m ve ma\207aza) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 425 Tm (stoklar\210n\210 kontrol et.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 405 Tm (Steglitz ula\212\210m rehberi) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 389 Tm (TK Maxx\223e ula\212\210m) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (1) Tj ET
-endstream
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 7 0 R /Annots [6 0 R] >>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 8 0 R /Annots [6 0 R 7 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [26 168 414 182] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Berlin%20Brandenburg%20Airport&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 306 170 320] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin) >> >>
-endobj
-11 0 obj
-<< /Length 2112 >>
+<< /Length 2875 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (01 / SEYAHATLER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (U\206u\212 ve konaklama) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Kesinle\212en rezervasyonlar \227 yerel saatler) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (07 ARALIK / PAZARTES\202) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (AJet VF57 ? Basic / U Class) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (11:35 SAW > 12:40 BER) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (Direkt ? 3 saat 5 dakika) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 501 Tm (Bilette kabin ve u\206ak alt\210 bagaj\210 yok.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 481 Tm (09 ARALIK / \200AR\204AMBA) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 461 Tm (AJet VF60 ? ECOJET) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 447 Tm (17:05 BER > 22:05 SAW) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 433 Tm (Direkt ? 3 saat) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 419 Tm (8 kg kabin \(55 \226 40 \226 23 cm\) + 25 kg u\206ak alt\210.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 399 Tm (easyHotel Berlin Hackescher Markt) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 385 Tm (Rosenthaler Stra\214e 69, 10119 Berlin. Standard Double Room, 1 ki\212i,) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 371 Tm (2) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 357 Tm (gece. Giri\212 7 Aral\210k 15:00; \206\210k\210\212 9 Aral\210k 11:00 \(otel saatlerini) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 343 Tm (teyit et\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 323 Tm (\203denen: 108 \217 ? \212ehir vergisi dahil ? iadesiz.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 309 Tm (Otelin haritadaki konumu) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (2) Tj ET
-endstream
-endobj
-12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R /Annots [10 0 R] >>
-endobj
-13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 198 194 212] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Berlin%20Brandenburg%20Airport&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
-endobj
-14 0 obj
-<< /Length 2825 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (01 / SEYAHATLER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (BER > Otel) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (7 Aral\210k \227 havaliman\210ndan \212ehir merkezine) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (BER > Otel) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (7 Aral\210k \226 havaliman\210ndan \212ehir merkezine) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (\202ni\212ten sonra) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (1. Pasaport kontrol\213nden ge\206; \206\210k\210\212ta tren \(Bahn / S-Bahn\)) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 535 Tm (tabelalar\210n\210) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 521 Tm (izle.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 501 Tm (2. Terminal 1 alt\210ndaki tren istasyonuna \(U2\) git. Bilet) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 487 Tm (makineleri E0, U1) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 473 Tm (ve U2 katlar\210nda; S-Bahn dan\210\212ma noktas\210 U1.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 453 Tm (3. Yeti\212kin Berlin ABC tek y\211n bileti al. K?\207\210t bilet \211nceden) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 439 Tm (onayl\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 425 Tm (de\207ilse peronda damgalat; mobil bileti binmeden \211nce etkinle\212tir.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 405 Tm (4. Normal g\213zerg?hta S9 Spandau y\211n\213ne bin; Hackescher Markt) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 391 Tm (dura\207\210nda in.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 371 Tm (Flughafen BER) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 351 Tm (Warschauer Stra\214e) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 331 Tm (Alexanderplatz) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 311 Tm (Hackescher Markt) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 291 Tm (5. Hackescher Markt\223tan otele yakla\212\210k 700 m y\213r\213. Tahmini toplam) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 277 Tm (yolculuk 60\22075 dk. Alternatif: Alexanderplatz\223da U8 Wittenau y\211n\213,) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 263 Tm (Rosenthaler Platz\223da in.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 243 Tm (\204ema se\206ilmi\212 duraklar\210 g\211sterir; t\213m duraklar de\207ildir. Seyahat) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 229 Tm (g\213n\213 sefer) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 215 Tm (de\207i\212ikliklerini kontrol et.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 201 Tm (Canl\210 toplu ta\212\210ma g\213zerg?h\210) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (3) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 500 Tm (2. Terminal 1 alt\210ndaki tren istasyonuna \(U2\) git. Bilet) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 486 Tm (makineleri E0, U1) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 472 Tm (ve U2 katlar\210nda; S-Bahn dan\210\212ma noktas\210 U1.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 451 Tm (3. Yeti\212kin Berlin ABC tek y\211n bileti al. K?\207\210t bilet \211nceden) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 437 Tm (onayl\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 423 Tm (de\207ilse peronda damgalat; mobil bileti binmeden \211nce etkinle\212tir.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 402 Tm (4. Normal g\213zerg?hta S9 Spandau y\211n\213ne bin; Hackescher Markt) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 388 Tm (dura\207\210nda in.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 367 Tm (Flughafen BER) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 346 Tm (Warschauer Stra\214e) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 325 Tm (Alexanderplatz) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 304 Tm (Hackescher Markt) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 283 Tm (5. Hackescher Markt\222tan otele yakla\212\210k 700 m y\213r\213. Tahmini toplam) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 269 Tm (yolculuk 60\21775 dk. Alternatif: Alexanderplatz\222da U8 Wittenau) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 255 Tm (y\211n\213,) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 241 Tm (Rosenthaler Platz\222da in.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 220 Tm (\204ema se\206ilmi\212 duraklar\210 g\211sterir; t\213m duraklar de\207ildir. Seyahat) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 206 Tm (g\213n\213 sefer) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 192 Tm (de\207i\212ikliklerini kontrol et.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 171 Tm (Canl\210 toplu ta\212\210ma g\213zerg?h\210 >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (2) Tj ET
 endstream
 endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 10 0 R /Annots [9 0 R] >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 182 414 196] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/subscriptions-and-tickets) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 168 414 182] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/subscriptions-and-tickets/all-apps/fahrinfo-app) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 154 414 168] /Border [0 0 0] /A << /S /URI /URI (https://ber.berlin-airport.de/en/orientation/getting-here/public-transport.html) >> >>
+endobj
 15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 14 0 R /Annots [13 0 R] >>
-endobj
-16 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 196 200 210] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/subscriptions-and-tickets) >> >>
-endobj
-17 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 180 164 194] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/subscriptions-and-tickets/all-apps/fahrinfo-app) >> >>
-endobj
-18 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 164 182 178] /Border [0 0 0] /A << /S /URI /URI (https://ber.berlin-airport.de/en/orientation/getting-here/public-transport.html) >> >>
-endobj
-19 0 obj
-<< /Length 3167 >>
+<< /Length 3166 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (01 / SEYAHATLER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Bilet ve damga) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Bir bilet, farkl\210 toplu ta\212\210ma ara\206lar\210) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Bilet ve damga) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Bir bilet, farkl\210 toplu ta\212\210ma ara\206lar\210) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (AB / ABC) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (AB: \212ehir i\206i. ABC: havaliman\210 dahil. U-Bahn, S-Bahn, tramvay,) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (otob\213s ve b\211lgesel trenler \(RE/RB/FEX\) ile BVG feribotlar\210nda) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (ge\206erli. ICE/IC/EC i\206in genel olarak ge\206erli de\207il.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 495 Tm (\203nceki ara\212t\210rmadaki tarife) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 481 Tm (Tek y\211n AB: 4 \217 | ABC: 5 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 461 Tm (24 saat AB: 11,20 \217 | ABC: 12,90 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 441 Tm (Tek y\211n: 120 dakika, ayn\210 y\211nde aktarma yap\210labilir; geri d\211n\213\212) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 427 Tm (i\206in) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 413 Tm (yeni bilet gerekir.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 393 Tm (Damgalatma ne demek?) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 379 Tm (K?\207\210t bilette ge\206erlilik ba\212lang\210c\210 bas\210l\210 de\207ilse, binmeden \211nce) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 365 Tm (Entwerter adl\210 onay makinesine bileti sok. Tarih ve saat bas\210l\210r.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 351 Tm (Zaten) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 337 Tm (ge\206erli olan bileti tekrar damgalatma.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 317 Tm (Turnike olmamas\210 \213cretsiz oldu\207u anlam\210na gelmez. Kontrol) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 303 Tm (s\210ras\210nda) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 289 Tm (ge\206erli bilet g\211sterilir. Mobil bilette uygulaman\210n ge\206erlilik) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 275 Tm (ba\212lang\210c\210n\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 261 Tm (kontrol et.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 241 Tm (Tarifeler ve seferler \211nceki ara\212t\210rmadan al\210nm\210\212t\210r; seyahat) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 227 Tm (\211ncesi resm?) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 213 Tm (kaynaklardan yeniden kontrol edilmelidir.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 199 Tm (BVG bilet ve tarife bilgileri) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 183 Tm (BVG Fahrinfo uygulamas\210) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 167 Tm (BER toplu ta\212\210ma bilgileri) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (4) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 542 Tm (AB: \212ehir i\206i. ABC: havaliman\210 dahil. U-Bahn, S-Bahn, tramvay,) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (otob\213s ve b\211lgesel trenler \(RE/RB/FEX\) ile BVG feribotlar\210nda) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (ge\206erli. ICE/IC/EC i\206in genel olarak ge\206erli de\207il.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 493 Tm (\203nceki ara\212t\210rmadaki tarife) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 479 Tm (Tek y\211n AB: 4 \216 | ABC: 5 \216) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (24 saat AB: 11,20 \216 | ABC: 12,90 \216) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 437 Tm (Tek y\211n: 120 dakika, ayn\210 y\211nde aktarma yap\210labilir; geri d\211n\213\212) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 423 Tm (i\206in) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 409 Tm (yeni bilet gerekir.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 388 Tm (Damgalatma ne demek?) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 374 Tm (K?\207\210t bilette ge\206erlilik ba\212lang\210c\210 bas\210l\210 de\207ilse, binmeden \211nce) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 360 Tm (Entwerter adl\210 onay makinesine bileti sok. Tarih ve saat bas\210l\210r.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 346 Tm (Zaten) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 332 Tm (ge\206erli olan bileti tekrar damgalatma.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 311 Tm (Turnike olmamas\210 \213cretsiz oldu\207u anlam\210na gelmez. Kontrol) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 297 Tm (s\210ras\210nda) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 283 Tm (ge\206erli bilet g\211sterilir. Mobil bilette uygulaman\210n ge\206erlilik) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 269 Tm (ba\212lang\210c\210n\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 255 Tm (kontrol et.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 234 Tm (Tarifeler ve seferler \211nceki ara\212t\210rmadan al\210nm\210\212t\210r; seyahat) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 220 Tm (\211ncesi resm?) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 206 Tm (kaynaklardan yeniden kontrol edilmelidir.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 185 Tm (BVG bilet ve tarife bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 171 Tm (BVG Fahrinfo uygulamas\210 >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 157 Tm (BER toplu ta\212\210ma bilgileri >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (3) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 15 0 R /Annots [12 0 R 13 0 R 14 0 R] >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 273 414 287] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 259 414 273] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Alexanderplatz%2C%20Berlin&destination=Berlin%20Brandenburg%20Airport&travelmode=transit) >> >>
+endobj
+19 0 obj
+<< /Length 2348 >>
+stream
+0.97 0.96 0.93 rg 0 0 440 700 re f
+0.09 0.30 0.25 rg 0 588 440 112 re f
+0.82 0.67 0.35 rg 0 584 440 4 re f
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Otel > BER) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (9 Aral\210k \226 \211nce eczane, sonra havaliman\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (09:30\21711:00) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (Otelden \206\210k\210\212; \206antan\210 haz\210rla.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (11:00\21712:15) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (ALEXA AVM\222ye git, eczaneden iki kutuyu teslim al. Yeme\207i m\213mk\213nse) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 500 Tm (teslimden \211nce ye.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 479 Tm (12:30\21713:00) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 465 Tm (Alexanderplatz istasyonuna ge\206; ABC biletini al ve ge\206erli hale) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 451 Tm (getir.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 430 Tm (13:00 civar\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 416 Tm (S9 Flughafen BER y\211n\213ne bin. Canl\210 tarifeyi kontrol et.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 395 Tm (14:00 hedef) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 381 Tm (BER: bagaj teslimi, varsa Tax Free, pasaport ve g\213venlik.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 360 Tm (17:05) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 346 Tm (VF60 \202stanbul u\206u\212u; 22:05 SAW var\210\212.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 325 Tm (Saatler planlama hedefidir, tren kalk\210\212 saati de\207ildir. So\207uk) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 311 Tm (muhafaza s\213resini) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 297 Tm (uzatmak i\206in teslimi \211nceki plandan daha ge\206 \211nerdim.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 276 Tm (Otel > Eczane \(y\213r\213y\213\212\) >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 262 Tm (Alexanderplatz > BER \(tren\) >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (4) Tj ET
 endstream
 endobj
 20 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R /Annots [16 0 R 17 0 R 18 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R /Annots [17 0 R 18 0 R] >>
 endobj
 21 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 286 164 300] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 168 414 182] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin) >> >>
 endobj
 22 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 270 188 284] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Alexanderplatz%2C%20Berlin&destination=Berlin%20Brandenburg%20Airport&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 154 414 168] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin) >> >>
 endobj
 23 0 obj
-<< /Length 2353 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (01 / SEYAHATLER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Otel > BER) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (9 Aral\210k \227 \211nce eczane, sonra havaliman\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (09:30\22011:00) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (Otelden \206\210k\210\212; \206antan\210 haz\210rla.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (11:00\22012:15) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (ALEXA AVM\223ye git, eczaneden iki kutuyu teslim al. Yeme\207i m\213mk\213nse) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 501 Tm (teslimden \211nce ye.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 481 Tm (12:30\22013:00) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 467 Tm (Alexanderplatz istasyonuna ge\206; ABC biletini al ve ge\206erli hale) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 453 Tm (getir.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 433 Tm (13:00 civar\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 419 Tm (S9 Flughafen BER y\211n\213ne bin. Canl\210 tarifeyi kontrol et.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 399 Tm (14:00 hedef) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 385 Tm (BER: bagaj teslimi, varsa Tax Free, pasaport ve g\213venlik.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 365 Tm (17:05) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 351 Tm (VF60 \202stanbul u\206u\212u; 22:05 SAW var\210\212.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 331 Tm (Saatler planlama hedefidir, tren kalk\210\212 saati de\207ildir. So\207uk) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 317 Tm (muhafaza s\213resini) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 303 Tm (uzatmak i\206in teslimi \211nceki plandan daha ge\206 \211nerdim.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 289 Tm (Otel > Eczane \(y\213r\213y\213\212\)) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 273 Tm (Alexanderplatz > BER \(tren\)) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (5) Tj ET
-endstream
+<< /Type /Annot /Subtype /Link /Rect [26 140 414 154] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin) >> >>
 endobj
 24 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R /Annots [21 0 R 22 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [26 126 414 140] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
 endobj
 25 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 278 122 292] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 112 414 126] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&travelmode=transit) >> >>
 endobj
 26 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 262 170 276] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=CAMP4%2C%20Karl-Marx-Allee%2032%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 98 414 112] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&travelmode=walking) >> >>
 endobj
 27 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 246 110 260] /Border [0 0 0] /A << /S /URI /URI (https://www.camp4.de/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 84 414 98] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
 endobj
 28 0 obj
-<< /Length 2773 >>
+<< /Length 4016 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (02 / YAPILACAK I\204LER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Eczane ve al\210\212veri\212) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Sipari\212 kesin \227 ma\207aza stoklar\210 teyit edilecek) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Alexa Apotheke / 9 Aral\210k) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (Grunerstra\214e 20, 10179 Berlin ? ALEXA AVM) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (VSL#3, 450 milyar CFU ? PZN 17456690) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (2 kutu / 60 sa\212e ? 79,97 \217 \226 2 = 159,94 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 501 Tm (\203n \211deme yok; eczanede \211deme. So\207uk muhafaza teyit edildi. Kart) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 487 Tm (kabul\213 teyit edilmedi.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 467 Tm (Otelden yakla\212\210k 20 dk y\213r\213y\213\212. Alternatif: Rosenthaler Platz > U8) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 453 Tm (Hermannstra\214e y\211n\213 > Alexanderplatz \(2 durak\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 433 Tm (Telefon: +49 30 27581640. \203nceki bilgi: 09:00\22020:00. \205r\213n\213 \210s\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 419 Tm (yal\210t\210ml\210 \206antada, dondurmadan ve \213retici ko\212ullar\210na uygun) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 405 Tm (bi\206imde) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 391 Tm (kabinde ta\212\210.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 371 Tm (CAMP4 Outdoor) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 357 Tm (Karl-Marx-Allee 32, Berlin. \203nceki bilgi: 11:00\22020:00. Tel. +49 30) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 343 Tm (322966200. Salomon ayakkab\210, mont ve s\210rt \206antas\210 bak\210lacak;) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 329 Tm (model,) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 315 Tm (numara ve Salomon mont sto\207u kesin de\207il.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 295 Tm (Schillingstra\214e. Tek AB bileti; y\213r\213y\213\212 de m\213mk\213n.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 281 Tm (Eczaneye y\213r\213y\213\212) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 265 Tm (CAMP4 ma\207azas\210na y\213r\213y\213\212) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 249 Tm (CAMP4 \213r\213nleri) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (6) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Eczane ve al\210\212veri\212) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Kesin sipari\212 ve \213\206 ana ma\207aza) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (9 Aral\210k: Alexa Apotheke, Grunerstra\214e 20, ALEXA AVM. 2 kutu) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (VSL#3, PZN 17456690, 60 sa\212e, toplam 159,94 \216. Eczane sipari\212i) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 535 Tm (teyit etti; \211n \211deme yok, teslimde \211deme. Kart kabul\213 hen\213z) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 521 Tm (teyitsiz. \205reticinin saklama ko\212ullar\210na uygun bi\206imde \210s\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 507 Tm (yal\210t\210ml\210 \206antada kabinde ta\212\210.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 486 Tm (1. TK Maxx \226 Schlo\214stra\214e 34, Das Schloss AVM, 10.00\21720.00. \203nce) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 472 Tm (mont ve \206anta f\210rsatlar\210na bak.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 451 Tm (2. SportScheck \226 Schlo\214stra\214e 10, Boulevard Berlin, 10.00\21720.00.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 437 Tm (Ana hedef Salomon ayakkab\210lar.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 416 Tm (3. Globetrotter \226 Schlo\214stra\214e 20, 10.30\21719.00. Eksik kalan mont,) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 402 Tm (\206anta veya ayakkab\210. \205\206 ma\207aza da ayn\210 caddede.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 381 Tm (Otelden Rosenthaler Platz istasyonuna y\213r\213. U8 Wittenau y\211n\213 >) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 367 Tm (Bernauer Stra\214e > Voltastra\214e > Gesundbrunnen > Pankstra\214e >) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 353 Tm (Osloer Stra\214e.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 332 Tm (Osloer Stra\214e'de U9 Rathaus Steglitz y\211n\213ne aktarma yap. TK Maxx) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 318 Tm (ile ba\212lamak i\206in son durak Rathaus Steglitz'de in; alternatif) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 304 Tm (Schlo\214stra\214e \(bir \211nceki durak\).) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 283 Tm (D\211n\213\212: Schlo\214stra\214e veya Rathaus Steglitz > U9 Osloer Stra\214e > U8) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 269 Tm (Hermannstra\214e y\211n\213 > Rosenthaler Platz. Berlin AB bileti;) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 255 Tm (yakla\212\210k 40\21750 dakika \(tahmin\). Sefer durumunu BVG'den kontrol) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 241 Tm (et.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 220 Tm (Fender Jazz Bass telleri: Concert Idee, stok teyitsiz. Mac mini) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 206 Tm (dock ve parf\213m: ALEXA'da MediaMarkt ve Douglas, yaln\210z fiyat) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 192 Tm (avantaj\210 varsa. Ritter Sport ve Noel pazar\210 kupas\210 da listede.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 171 Tm (1. TK Maxx \226 34) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 157 Tm (2. SportScheck \226 10) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 143 Tm (3. Globetrotter \226 20) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 129 Tm (Otel > eczane >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 115 Tm (Otel > TK Maxx \(toplu ta\212\210ma\) >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 101 Tm (TK Maxx > SportScheck >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 87 Tm (SportScheck > Globetrotter >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (5) Tj ET
 endstream
 endobj
 29 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 28 0 R /Annots [25 0 R 26 0 R 27 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 28 0 R /Annots [21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R] >>
 endobj
 30 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 334 200 348] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Apple%20Rosenthaler%20Stra%C3%9Fe%2044%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 560 414 574] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
 endobj
 31 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 318 182 332] /Border [0 0 0] /A << /S /URI /URI (https://www.apple.com/de/retail/rosenthalerstrasse/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 546 414 560] /Border [0 0 0] /A << /S /URI /URI (https://dasschloss.de/shops/tk-maxx/) >> >>
 endobj
 32 0 obj
-<< /Length 1952 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (02 / YAPILACAK I\204LER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Al\210\212veri\212 haritas\210) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (\204ematik konumlar \227 ger\206ek rota i\206in ba\207lant\210lar) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Otel K) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (Apple) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 523 Tm (Hackescher Markt) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 509 Tm (Alexanderplatz) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 489 Tm (CAMP4) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 475 Tm (Eczane) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 455 Tm (Apple Store) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 441 Tm (Rosenthaler Stra\214e 44, Berlin. Otelle ayn\210 cadde; \211nceki bilgi) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 427 Tm (10:00\22020:00. Ziyaret iste\207e ba\207l\210.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 407 Tm (Al\210\212veri\212 kontrol\213) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 393 Tm (\202ki \206ift Salomon ayakkab\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 379 Tm (Mont) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 365 Tm (S\210rt \206antas\210 \(kabin \211l\206\213lerini kontrol et\)) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 351 Tm (Apple \213r\213nleri / Tax Free imk?n\210n\210 sor) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 337 Tm (Otelden Apple Store\223a y\213r\213y\213\212) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 321 Tm (Apple resm? ma\207aza sayfas\210) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (7) Tj ET
-endstream
+<< /Type /Annot /Subtype /Link /Rect [26 532 414 546] /Border [0 0 0] /A << /S /URI /URI (https://www.sportscheck.com/filialen/?locale=de&storepath=berlin-steglitz) >> >>
 endobj
 33 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 32 0 R /Annots [30 0 R 31 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [26 518 414 532] /Border [0 0 0] /A << /S /URI /URI (https://www.globetrotter.de/filialen/berlin/) >> >>
 endobj
 34 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 300 230 314] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Brandenburg%20Gate%20Berlin&destination=Checkpoint%20Charlie%20Berlin&travelmode=walking&waypoints=Holocaust%20Memorial%20Berlin) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 504 414 518] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/de/verbindungen/linienuebersicht/u8) >> >>
 endobj
 35 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 284 182 298] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Brandenburg%20Gate%20Berlin&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 490 414 504] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/connections/route-overview/u9) >> >>
 endobj
 36 0 obj
-<< /Length 2358 >>
+<< /Length 1003 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (03 / GIDILECEK YERLER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Tarih? Berlin) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (8 Aral\210k \227 \211nerilen y\213r\213y\213\212 s\210ras\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (01 Brandenburg Kap\210s\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (Pariser Platz 1. A\206\210k hava, \213cretsiz. 1788\2201791 y\210llar\210nda in\212a) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (edilen) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (yeniden birle\212me simgesi.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 495 Tm (02 Holokost An\210t\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 475 Tm (Cora-Berliner-Stra\214e 1. A\206\210k hava an\210t\210 \213cretsiz ve s\213rekli) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 461 Tm (eri\212ilebilir. Yer alt\210 sergisi \211nceki bilgiye g\211re Sal\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 447 Tm (10:00\22018:00, son) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 433 Tm (giri\212 17:15; Pazartesi kapal\210.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 413 Tm (03 Checkpoint Charlie) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 393 Tm (Friedrichstra\214e 43\22045. A\206\210k hava \213cretsiz; m\213zeler \213cretli) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 379 Tm (olabilir.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 365 Tm (En yak\210n metro Kochstra\214e \(U6\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 345 Tm (Holokost An\210t\210 tarihsel bir anma mek?n\210d\210r; ziyaret s\210ras\210nda) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 331 Tm (alan\210n anlam\210na uygun) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 317 Tm (davran\210lmas\210 beklenir.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 303 Tm (\205\206 noktay\210 kapsayan y\213r\213y\213\212 rotas\210) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 287 Tm (Otelden Brandenburg Kap\210s\210) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (8) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Eczane ve al\210\212veri\212) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Kesin sipari\212 ve \213\206 ana ma\207aza) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 563 Tm (Globetrotter > otel >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 549 Tm (TK Maxx ma\207aza bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 535 Tm (SportScheck \212ube bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 521 Tm (Globetrotter \212ube bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 507 Tm (BVG U8 >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 493 Tm (BVG U9 >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (6) Tj ET
 endstream
 endobj
 37 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 36 0 R /Annots [34 0 R 35 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 36 0 R /Annots [30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R] >>
 endobj
 38 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 274 218 288] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexanderplatz%2C%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 490 414 504] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin) >> >>
 endobj
 39 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 258 206 272] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Alexanderplatz%2C%20Berlin&destination=Rotes%20Rathaus%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 476 414 490] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Rosenthaler%20Platz%20Berlin) >> >>
 endobj
 40 0 obj
-<< /Length 2332 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (03 / GIDILECEK YERLER) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Noel pazarlar\210) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (7 Aral\210k ak\212am\210 \227 iki yak\210n se\206enek) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Alexanderplatz Noel Pazar\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (\203nceki ara\212t\210rma: 23 Kas\210m\22026 Aral\210k 2026, 11:00\22022:00. Giri\212) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (\213cretsiz. Alexanderplatz meydan\210nda.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 509 Tm (Rotes Rathaus Noel Pazar\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 489 Tm (Rathausstra\214e 15 \206evresi. \203nceki bilgi: hafta i\206i 12:00\22022:00.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 475 Tm (Giri\212) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 461 Tm (\213cretsiz; d\211nme dolap ve buz pateni gibi etkinlikler \213cretli) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 447 Tm (olabilir.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 427 Tm (Tarih? rota \212emas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 407 Tm (1 Brandenburg Kap\210s\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 393 Tm (Pariser Platz) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 373 Tm (2 Holokost An\210t\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 359 Tm (Cora-Berliner-Stra\214e) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 339 Tm (3 Checkpoint Charlie) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 325 Tm (Friedrichstra\214e) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 305 Tm (Pazar ve sergi saatlerini ziyaret g\213n\213 kontrol et. \204emalar \211l\206ekli) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 291 Tm (de\207ildir.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 277 Tm (Otelden Alexanderplatz\223a y\213r\213y\213\212) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 261 Tm (Alexanderplatz > Rotes Rathaus) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (9) Tj ET
-endstream
+<< /Type /Annot /Subtype /Link /Rect [26 462 414 476] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Hackescher%20Markt%20Berlin) >> >>
 endobj
 41 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 40 0 R /Annots [38 0 R 39 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [26 448 414 462] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Alexanderplatz%20Berlin) >> >>
 endobj
 42 0 obj
-<< /Length 2807 >>
+<< /Type /Annot /Subtype /Link /Rect [26 434 414 448] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin) >> >>
+endobj
+43 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 420 414 434] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin) >> >>
+endobj
+44 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 406 414 420] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin) >> >>
+endobj
+45 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 392 414 406] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin) >> >>
+endobj
+46 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 378 414 392] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin) >> >>
+endobj
+47 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 364 414 378] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
+endobj
+48 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 350 414 364] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Apple%20Rosenthaler%20Stra%C3%9Fe%2044%20Berlin&travelmode=walking) >> >>
+endobj
+49 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 336 414 350] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&travelmode=transit) >> >>
+endobj
+50 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 322 414 336] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Alexa%20Apotheke%2C%20Grunerstra%C3%9Fe%2020%2C%20Berlin&destination=Berlin%20Brandenburg%20Airport&travelmode=transit) >> >>
+endobj
+51 0 obj
+<< /Length 2002 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (04 / ALINACAKLAR) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (Haz\210rl\210k listesi) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Belgeler \227 elektronik \227 ki\212isel ihtiya\206lar) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Al\210\212veri\212 haritas\210) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Merkez ve Steglitz ayr\210 b\211lgeler) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Ana giyim al\210\212veri\212i: TK Maxx, SportScheck ve Globetrotter. \205\206\213) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (Schlo\214stra\214e \213zerinde.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (Apple Store, Rosenthaler Stra\214e 44: otelle ayn\210 cadde, iste\207e) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (ba\207l\210. Eczane, Douglas ve MediaMarkt ALEXA AVM'de.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 493 Tm (Otel) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 479 Tm (U8 Rosenthaler Platz) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 465 Tm (S9 Hackescher Markt) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 451 Tm (Alexanderplatz) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 437 Tm (ALEXA / Eczane) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 423 Tm (Steglitz \226 al\210\212veri\212) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 409 Tm (1. TK Maxx \226 34) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 395 Tm (2. SportScheck \226 10) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 381 Tm (3. Globetrotter \226 20) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 367 Tm (Otel > eczane >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 353 Tm (Otel > Apple Store >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 339 Tm (Otel > Steglitz >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 325 Tm (Eczane > BER >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (7) Tj ET
+endstream
+endobj
+52 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R /Annots [38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R] >>
+endobj
+53 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 287 414 301] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Brandenburg%20Gate%20Berlin&destination=Checkpoint%20Charlie%20Berlin&travelmode=walking&waypoints=Holocaust%20Memorial%20Berlin) >> >>
+endobj
+54 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 273 414 287] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Brandenburg%20Gate%20Berlin&travelmode=transit) >> >>
+endobj
+55 0 obj
+<< /Length 2347 >>
+stream
+0.97 0.96 0.93 rg 0 0 440 700 re f
+0.09 0.30 0.25 rg 0 588 440 112 re f
+0.82 0.67 0.35 rg 0 584 440 4 re f
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Tarih? Berlin) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (8 Aral\210k \226 \211nerilen y\213r\213y\213\212 s\210ras\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (01 Brandenburg Kap\210s\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 542 Tm (Pariser Platz 1. A\206\210k hava, \213cretsiz. 1788\2171791 y\210llar\210nda in\212a) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (edilen) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (yeniden birle\212me simgesi.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 493 Tm (02 Holokost An\210t\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 472 Tm (Cora-Berliner-Stra\214e 1. A\206\210k hava an\210t\210 \213cretsiz ve s\213rekli) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (eri\212ilebilir. Yer alt\210 sergisi \211nceki bilgiye g\211re Sal\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 444 Tm (10:00\21718:00, son) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 430 Tm (giri\212 17:15; Pazartesi kapal\210.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 409 Tm (03 Checkpoint Charlie) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 388 Tm (Friedrichstra\214e 43\21745. A\206\210k hava \213cretsiz; m\213zeler \213cretli) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 374 Tm (olabilir.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 360 Tm (En yak\210n metro Kochstra\214e \(U6\).) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 339 Tm (Holokost An\210t\210 tarihsel bir anma mek?n\210d\210r; ziyaret s\210ras\210nda) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 325 Tm (alan\210n anlam\210na uygun) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 311 Tm (davran\210lmas\210 beklenir.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 290 Tm (\205\206 noktay\210 kapsayan y\213r\213y\213\212 rotas\210 >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 276 Tm (Otelden Brandenburg Kap\210s\210 >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (8) Tj ET
+endstream
+endobj
+56 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R /Annots [53 0 R 54 0 R] >>
+endobj
+57 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 259 414 273] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=Alexanderplatz%2C%20Berlin&travelmode=walking) >> >>
+endobj
+58 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 245 414 259] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Alexanderplatz%2C%20Berlin&destination=Rotes%20Rathaus%20Berlin&travelmode=walking) >> >>
+endobj
+59 0 obj
+<< /Length 2321 >>
+stream
+0.97 0.96 0.93 rg 0 0 440 700 re f
+0.09 0.30 0.25 rg 0 588 440 112 re f
+0.82 0.67 0.35 rg 0 584 440 4 re f
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Noel pazarlar\210) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (7 Aral\210k ak\212am\210 \226 iki yak\210n se\206enek) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Alexanderplatz Noel Pazar\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 542 Tm (\203nceki ara\212t\210rma: 23 Kas\210m\21726 Aral\210k 2026, 11:00\21722:00. Giri\212) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (\213cretsiz. Alexanderplatz meydan\210nda.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 507 Tm (Rotes Rathaus Noel Pazar\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 486 Tm (Rathausstra\214e 15 \206evresi. \203nceki bilgi: hafta i\206i 12:00\21722:00.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 472 Tm (Giri\212) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (\213cretsiz; d\211nme dolap ve buz pateni gibi etkinlikler \213cretli) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 444 Tm (olabilir.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 423 Tm (Tarih? rota \212emas\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 402 Tm (1 Brandenburg Kap\210s\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 388 Tm (Pariser Platz) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 367 Tm (2 Holokost An\210t\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 353 Tm (Cora-Berliner-Stra\214e) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 332 Tm (3 Checkpoint Charlie) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 318 Tm (Friedrichstra\214e) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 297 Tm (Pazar ve sergi saatlerini ziyaret g\213n\213 kontrol et. \204emalar) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 283 Tm (\211l\206ekli de\207ildir.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 262 Tm (Otelden Alexanderplatz\222a y\213r\213y\213\212 >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 248 Tm (Alexanderplatz > Rotes Rathaus >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (9) Tj ET
+endstream
+endobj
+60 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 59 0 R /Annots [57 0 R 58 0 R] >>
+endobj
+61 0 obj
+<< /Length 2793 >>
+stream
+0.97 0.96 0.93 rg 0 0 440 700 re f
+0.09 0.30 0.25 rg 0 588 440 112 re f
+0.82 0.67 0.35 rg 0 584 440 4 re f
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Haz\210rl\210k listesi) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Belgeler \226 elektronik \226 ki\212isel ihtiya\206lar) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Belgeler ve para) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (Ye\212il pasaport ve T.C. kimlik kart\210) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 535 Tm (U\206u\212 biletleri ve otel onay belgesi) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 521 Tm (Eczane sipari\212 yaz\210\212malar\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 507 Tm (180 \217 nakit ve kredi kartlar\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 507 Tm (180 \216 nakit ve kredi kartlar\210) Tj ET
 BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 493 Tm (Varsa doktor raporu/re\206ete ve seyahat sa\207l\210k sigortas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 473 Tm (Elektronik) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 459 Tm (iPhone, \212arj adapt\211r\213 ve kablo) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 445 Tm (Powerbank \(kabin/ki\212isel e\212ya kurallar\210na uygun\), kulakl\210k) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 431 Tm (Vodafone Avrupa dola\212\210m hakk\210 ve veri dola\212\210m\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 417 Tm (BVG Fahrinfo ve \206evrimd\210\212\210 Berlin haritas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 397 Tm (Giyim ve ta\212\210ma) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 383 Tm (Mont, ayakkab\210, yedek \206orap ve i\206 \206ama\212\210r\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 369 Tm (Yedek ti\212\211rt, atk\210, bere, eldiven) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 355 Tm (Di\212 f\210r\206as\210, macun ve ki\212isel ila\206lar) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 341 Tm (K\213\206\213k ki\212isel e\212ya \206antas\210 \(gidi\212 hakk\210n\210 teyit et\)) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 327 Tm (Probiyotik i\206in \210s\210 yal\210t\210ml\210 ta\212\210ma \206antas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 313 Tm (Gidi\212te bilette kabin bagaj\210 yok. 4 kg / 40 \226 30 \226 15 cm ki\212isel) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 299 Tm (e\212ya hakk\210n\210 AJet ile) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 285 Tm (teyit et. D\211n\213\212te 8 kg kabin ve 25 kg u\206ak alt\210 hakk\210 belgede) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 271 Tm (mevcut.) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (10) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 472 Tm (Elektronik) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (iPhone, \212arj adapt\211r\213 ve kablo) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 444 Tm (Powerbank \(kabin/ki\212isel e\212ya kurallar\210na uygun\), kulakl\210k) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 430 Tm (Vodafone Avrupa dola\212\210m hakk\210 ve veri dola\212\210m\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 416 Tm (BVG Fahrinfo ve \206evrimd\210\212\210 Berlin haritas\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 395 Tm (Giyim ve ta\212\210ma) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 381 Tm (Mont, ayakkab\210, yedek \206orap ve i\206 \206ama\212\210r\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 367 Tm (Yedek ti\212\211rt, atk\210, bere, eldiven) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 353 Tm (Di\212 f\210r\206as\210, macun ve ki\212isel ila\206lar) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 339 Tm (K\213\206\213k ki\212isel e\212ya \206antas\210 \(gidi\212 hakk\210n\210 teyit et\)) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 325 Tm (Probiyotik i\206in \210s\210 yal\210t\210ml\210 ta\212\210ma \206antas\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 311 Tm (Gidi\212te bilette kabin bagaj\210 yok. 4 kg / 40 \225 30 \225 15 cm ki\212isel) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 297 Tm (e\212ya hakk\210n\210 AJet ile) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 283 Tm (teyit et. D\211n\213\212te 8 kg kabin ve 25 kg u\206ak alt\210 hakk\210 belgede) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 269 Tm (mevcut.) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (10) Tj ET
 endstream
 endobj
-43 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 42 0 R  >>
+62 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 61 0 R  >>
 endobj
-44 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 184 128 198] /Border [0 0 0] /A << /S /URI /URI (https://ajet.com/tr) >> >>
+63 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 385 414 399] /Border [0 0 0] /A << /S /URI /URI (https://ajet.com/tr) >> >>
 endobj
-45 0 obj
-<< /Length 2927 >>
+64 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 371 414 385] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en) >> >>
+endobj
+65 0 obj
+<< /Length 1872 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (04 / ALINACAKLAR) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (B\213t\206e ve \211zet) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (180 \217 nakit \227 b\213y\213k al\210\212veri\212ler kartla) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Havaliman\210 ula\212\210m\210 10 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (\204ehir i\206i ula\212\210m 15 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 523 Tm (Yeme i\206me 90 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 503 Tm (Kahve ve Noel pazar\210 25 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 483 Tm (Acil durum 40 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 463 Tm (TOPLAM 180 \217) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 443 Tm (Eczane 159,94 \217 ve di\207er al\210\212veri\212ler kartla planland\210. Kart) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 429 Tm (kabul\213) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 415 Tm (kesinle\212mezse eczane i\206in alternatif \211deme ayarla.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 395 Tm (7 Aral\210k Pazartesi) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 381 Tm (U\206u\212 > BER > otel > Apple Store \(iste\207e ba\207l\210\) > Noel pazar\210.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 361 Tm (8 Aral\210k Sal\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 347 Tm (Brandenburg Kap\210s\210 > Holokost An\210t\210 > Checkpoint Charlie > CAMP4) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 333 Tm (ve) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 319 Tm (al\210\212veri\212.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 299 Tm (9 Aral\210k \200ar\212amba) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 285 Tm (Otelden \206\210k\210\212 > eczane > Alexanderplatz > BER > \202stanbul.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 271 Tm (A\206\210k konular: gidi\212 ki\212isel e\212ya hakk\210, eczane kart kabul\213, ma\207aza) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 257 Tm (stoklar\210, seyahat) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 243 Tm (g\213n\213 tren ve \206al\210\212ma saatleri. Rezervasyonlar kullan\210c\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 229 Tm (belgelerine, di\207er bilgiler) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 215 Tm (\211nceki ara\212t\210rmaya dayan\210r; bu PDF\223de yeni canl\210 do\207rulama) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 201 Tm (yap\210lmad\210.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 187 Tm (AJet resm? sitesi) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (11) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (B\213t\206e ve \211zet) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (180 \216 nakit \226 giderler ayr\210 takip edilir) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (7 Aral\210k: u\206u\212 > BER > otel > Ritter Sport > Noel pazar\210.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 542 Tm (8 Aral\210k: Brandenburg Kap\210s\210 > Holokost An\210t\210 > Checkpoint) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (Charlie > Steglitz al\210\212veri\212i \(TK Maxx, SportScheck,) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (Globetrotter\).) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 493 Tm (9 Aral\210k: otelden \206\210k\210\212 > eczane > Alexanderplatz > BER >) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 479 Tm (\202stanbul.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (Planlanan ula\212\210m: 5 \216 + 11,20 \216 + 5 \216 = 21,20 \216. 180 \216 nakit) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 444 Tm (rezervi; b\213y\213k al\210\212veri\212ler kartla. Eczane 159,94 \216, otel 108 \216.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 430 Tm (Kart kabul\213, ma\207aza stoku ve g\213ncel ula\212\210m teyit edilmeli.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 409 Tm (Gidi\212 VF57 11.35\21712.40, d\211n\213\212 VF60 17.05\21722.05 \(yerel saatler\).) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 388 Tm (AJet >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 374 Tm (BVG >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (11) Tj ET
 endstream
 endobj
-46 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R /Annots [44 0 R] >>
+66 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 65 0 R /Annots [63 0 R 64 0 R] >>
 endobj
 xref
-0 47
+0 67
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000186 00000 n 
-0000000967 00000 n 
-0000001447 00000 n 
-0000001932 00000 n 
-0000002107 00000 n 
-0000002433 00000 n 
-0000004476 00000 n 
-0000004634 00000 n 
-0000004883 00000 n 
-0000007047 00000 n 
-0000007202 00000 n 
-0000007511 00000 n 
-0000010388 00000 n 
-0000010543 00000 n 
-0000010704 00000 n 
-0000010887 00000 n 
-0000011080 00000 n 
-0000014299 00000 n 
-0000014468 00000 n 
-0000014803 00000 n 
-0000015051 00000 n 
-0000017456 00000 n 
-0000017618 00000 n 
-0000017953 00000 n 
-0000018275 00000 n 
-0000018410 00000 n 
-0000021235 00000 n 
-0000021404 00000 n 
-0000021730 00000 n 
-0000021895 00000 n 
-0000023899 00000 n 
-0000024061 00000 n 
-0000024349 00000 n 
-0000024655 00000 n 
-0000027065 00000 n 
-0000027227 00000 n 
-0000027532 00000 n 
-0000027774 00000 n 
-0000030158 00000 n 
-0000030320 00000 n 
-0000033179 00000 n 
-0000033318 00000 n 
-0000033451 00000 n 
-0000036430 00000 n 
+0000000913 00000 n 
+0000001356 00000 n 
+0000001804 00000 n 
+0000002052 00000 n 
+0000004206 00000 n 
+0000004358 00000 n 
+0000004666 00000 n 
+0000007593 00000 n 
+0000007747 00000 n 
+0000007908 00000 n 
+0000008091 00000 n 
+0000008284 00000 n 
+0000011502 00000 n 
+0000011671 00000 n 
+0000012006 00000 n 
+0000012254 00000 n 
+0000014654 00000 n 
+0000014816 00000 n 
+0000015032 00000 n 
+0000015250 00000 n 
+0000015469 00000 n 
+0000015804 00000 n 
+0000016137 00000 n 
+0000016438 00000 n 
+0000016741 00000 n 
+0000020809 00000 n 
+0000021006 00000 n 
+0000021342 00000 n 
+0000021492 00000 n 
+0000021679 00000 n 
+0000021837 00000 n 
+0000022005 00000 n 
+0000022170 00000 n 
+0000023225 00000 n 
+0000023415 00000 n 
+0000023664 00000 n 
+0000023854 00000 n 
+0000024043 00000 n 
+0000024228 00000 n 
+0000024446 00000 n 
+0000024662 00000 n 
+0000024878 00000 n 
+0000025096 00000 n 
+0000025315 00000 n 
+0000025650 00000 n 
+0000025976 00000 n 
+0000026309 00000 n 
+0000026587 00000 n 
+0000028641 00000 n 
+0000028880 00000 n 
+0000029168 00000 n 
+0000029474 00000 n 
+0000031873 00000 n 
+0000032035 00000 n 
+0000032340 00000 n 
+0000032582 00000 n 
+0000034955 00000 n 
+0000035117 00000 n 
+0000037962 00000 n 
+0000038101 00000 n 
+0000038234 00000 n 
+0000038369 00000 n 
+0000040293 00000 n 
 trailer
-<< /Size 47 /Root 1 0 R >>
+<< /Size 67 /Root 1 0 R >>
 startxref
-36585
+40455
 %%EOF

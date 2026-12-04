@@ -3,16 +3,16 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 3 /Kids [9 0 R 14 0 R 21 0 R] >>
+<< /Type /Pages /Count 2 /Kids [11 0 R 25 0 R] >>
 endobj
 3 0 obj
-<< /Length 730 >>
+<< /Length 676 >>
 stream
 /CIDInit /ProcSet findresource begin
 12 dict begin
 begincmap
 /CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
-/CMapName /CustomTurkish def
+/CMapName /Turkish def
 /CMapType 2 def
 1 begincodespacerange
 <00> <FF>
@@ -20,7 +20,7 @@ endcodespacerange
 1 beginbfrange
 <20> <7E> <0020>
 endbfrange
-31 beginbfchar
+27 beginbfchar
 <80> <00c7>
 <81> <011e>
 <82> <0130>
@@ -35,23 +35,19 @@ endbfrange
 <8b> <00fc>
 <8c> <00df>
 <8d> <00e9>
-<8e> <00e8>
-<8f> <20ac>
-<90> <2013>
-<91> <2014>
-<92> <2018>
-<93> <2019>
-<94> <201c>
-<95> <201d>
-<96> <00d7>
-<97> <2022>
-<98> <2026>
-<99> <00e1>
-<9a> <00f3>
-<9b> <00e4>
-<9c> <00c4>
-<9d> <00c9>
-<9e> <00ea>
+<8e> <20ac>
+<8f> <2013>
+<90> <2014>
+<91> <2018>
+<92> <2019>
+<93> <201c>
+<94> <201d>
+<95> <00d7>
+<96> <2022>
+<97> <2026>
+<98> <00e4>
+<99> <00c4>
+<9a> <00c9>
 endbfchar
 endcmap
 CMapName currentdict /CMap defineresource pop
@@ -59,171 +55,160 @@ end end
 endstream
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /egrave /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /aacute /oacute /adieresis /Adieresis /Eacute /ecircumflex] >> /ToUnicode 3 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /adieresis /Adieresis /Eacute] >> /ToUnicode 3 0 R >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /egrave /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /aacute /oacute /adieresis /Adieresis /Eacute /ecircumflex] >> /ToUnicode 3 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [128 /Ccedilla /Gbreve /Idotaccent /Odieresis /Scedilla /Udieresis /ccedilla /gbreve /dotlessi /odieresis /scedilla /udieresis /germandbls /eacute /Euro /endash /emdash /quoteleft /quoteright /quotedblleft /quotedblright /multiply /bullet /ellipsis /adieresis /Adieresis /Eacute] >> /ToUnicode 3 0 R >>
 endobj
 6 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 402 164 416] /Border [0 0 0] /A << /S /URI /URI (https://hsnbrn.github.io/berlin-alisveris/rehber-steglitz.html) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 399 414 413] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&travelmode=transit) >> >>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 386 122 400] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%20Schlo%C3%9Fstra%C3%9Fe%2034%20Berlin&travelmode=transit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 385 414 399] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&travelmode=walking) >> >>
 endobj
 8 0 obj
-<< /Length 1981 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (GUNCEL DURUM) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (SportScheck ve Steglitz) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Web s\213r\213m\213 \227 ki\212isel rezervasyon kodlar\210 \206\210kar\210ld\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Son kararlar: eczane 2 kutuyu 9 Aral\210k i\206in sipari\212 ediyor; \211n) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (\211deme yok, teslimde \211deme. Kart kabul\213 hen\213z teyitsiz.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (Salomon, mont ve \206anta i\206in ana al\210\212veri\212 b\211lgesi art\210k Steglitz:) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (\211nce TK Maxx \(Schlo\214stra\214e 34\), sonra SportScheck \(10\) ve) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 501 Tm (gerekirse Globetrotter \(20\). CAMP4 \211nceki plan\210n bir par\206as\210d\210r,) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 487 Tm (art\210k \211ncelik de\207il.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 467 Tm (Mac mini dock ve parf\213m yaln\210zca fiyat uygunsa; eczane ile ayn\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 453 Tm (AVM\223de MediaMarkt ve Douglas\223a bak\210labilir. Fender Jazz Bass) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 439 Tm (telleri i\206in Concert Idee stok teyitsiz. G\213ncel ula\212\210m ve ma\207aza) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 425 Tm (stoklar\210n\210 kontrol et.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 405 Tm (Steglitz ula\212\210m rehberi) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 389 Tm (TK Maxx\223e ula\212\210m) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (1) Tj ET
-endstream
+<< /Type /Annot /Subtype /Link /Rect [26 371 414 385] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 8 0 R /Annots [6 0 R 7 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [26 357 414 371] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 300 224 314] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=SportScheck%20Schlo%C3%9Fstra%C3%9Fe%2010%20Berlin&travelmode=transit) >> >>
+<< /Length 2039 >>
+stream
+0.97 0.96 0.93 rg 0 0 440 700 re f
+0.09 0.30 0.25 rg 0 588 440 112 re f
+0.82 0.67 0.35 rg 0 584 440 4 re f
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (Steglitz\222e nas\210l gidilir?) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (Mitte > Steglitz \226 tek metro aktarmas\210) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Otelden Rosenthaler Platz istasyonuna y\213r\213. U8 Wittenau y\211n\213 >) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (Bernauer Stra\214e > Voltastra\214e > Gesundbrunnen > Pankstra\214e >) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 535 Tm (Osloer Stra\214e.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (Osloer Stra\214e'de U9 Rathaus Steglitz y\211n\213ne aktarma yap. TK Maxx) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 500 Tm (ile ba\212lamak i\206in son durak Rathaus Steglitz'de in; alternatif) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 486 Tm (Schlo\214stra\214e \(bir \211nceki durak\).) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 465 Tm (D\211n\213\212: Schlo\214stra\214e veya Rathaus Steglitz > U9 Osloer Stra\214e > U8) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 451 Tm (Hermannstra\214e y\211n\213 > Rosenthaler Platz. Berlin AB bileti;) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 437 Tm (yakla\212\210k 40\21750 dakika \(tahmin\). Sefer durumunu BVG'den kontrol) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 423 Tm (et.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 402 Tm (Otel > TK Maxx \(toplu ta\212\210ma\) >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 388 Tm (TK Maxx > SportScheck >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 374 Tm (SportScheck > Globetrotter >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 360 Tm (Globetrotter > otel >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (1) Tj ET
+endstream
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 284 224 298] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%20Schlo%C3%9Fstra%C3%9Fe%2010%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 10 0 R /Annots [6 0 R 7 0 R 8 0 R 9 0 R] >>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 268 230 282] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/connections) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 343 414 357] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin) >> >>
 endobj
 13 0 obj
-<< /Length 2472 >>
-stream
-0.97 0.96 0.93 rg 0 0 440 700 re f
-0.09 0.30 0.25 rg 0 588 440 112 re f
-0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (BERL\202N\223DE NOEL / 8 ARALIK 2026) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (SportScheck\223e nas\210l gidilir?) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Mitte > Steglitz | Tek metro aktarmas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Yakla\212\210k 40\22050 dk. \227 Berlin AB bileti) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (U8 + U9 | Bekleme ve y\213r\213y\213\212 dahil tahmin.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 529 Tm (01 Otelden \206\210k) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 515 Tm (Rosenthaler Stra\214e 69 > Rosenthaler Platz \(U8\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 495 Tm (02 U8 \227 Wittenau y\211n\213) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 481 Tm (Bernauer Str. > Voltastr. > Gesundbrunnen) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 467 Tm (> Pankstr. > Osloer Stra\214e \(5 durak\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 447 Tm (03 Osloer Stra\214e\223de aktarma) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 433 Tm (U9 \227 Rathaus Steglitz y\211n\213ne bin.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 413 Tm (04 Schlo\214stra\214e\223de in) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 399 Tm (Rathaus Steglitz\223den bir \211nceki durak.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 379 Tm (05 Boulevard Berlin AVM) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 365 Tm (Schlo\214stra\214e 10; SportScheck giri\212 kat\210nda.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 345 Tm (D\211n\213\212: U9 > U8) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 331 Tm (Schlo\214stra\214e > Osloer Str. \(U9, Osloer Str. y\211n\213\)) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 317 Tm (U8 Hermannstra\214e y\211n\213 > Rosenthaler Platz.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 303 Tm (Otelden ma\207azaya canl\210 navigasyon) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 287 Tm (Ma\207azadan otele d\211n\213\212 navigasyonu) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 271 Tm (BVG: g\213ncel g\213zerg?h ve \206al\210\212malar) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (2) Tj ET
-endstream
+<< /Type /Annot /Subtype /Link /Rect [26 329 414 343] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin) >> >>
 endobj
 14 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R /Annots [10 0 R 11 0 R 12 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [26 315 414 329] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/search/?api=1&query=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin) >> >>
 endobj
 15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 274 170 288] /Border [0 0 0] /A << /S /URI /URI (https://www.sportscheck.com/filialen/?locale=de&storepath=berlin-steglitz) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 301 414 315] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&destination=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&travelmode=transit) >> >>
 endobj
 16 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 258 194 272] /Border [0 0 0] /A << /S /URI /URI (https://www.globetrotter.de/filialen/berlin/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 287 414 301] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=TK%20Maxx%2C%20Schlo%C3%9Fstra%C3%9Fe%2034%2C%20Berlin&destination=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&travelmode=walking) >> >>
 endobj
 17 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 242 188 256] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%20Schlo%C3%9Fstra%C3%9Fe%2010%20Berlin&destination=Globetrotter%20Schlo%C3%9Fstra%C3%9Fe%2020%20Berlin&travelmode=walking) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 273 414 287] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=SportScheck%2C%20Schlo%C3%9Fstra%C3%9Fe%2010%2C%20Berlin&destination=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&travelmode=walking) >> >>
 endobj
 18 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 226 98 240] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/de/verbindungen/linienuebersicht/u8) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 259 414 273] /Border [0 0 0] /A << /S /URI /URI (https://www.google.com/maps/dir/?api=1&origin=Globetrotter%2C%20Schlo%C3%9Fstra%C3%9Fe%2020%2C%20Berlin&destination=easyHotel%20Berlin%20Hackescher%20Markt%2C%20Rosenthaler%20Stra%C3%9Fe%2069%2C%20Berlin&travelmode=transit) >> >>
 endobj
 19 0 obj
-<< /Type /Annot /Subtype /Link /Rect [26 210 98 224] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/de/verbindungen/linienuebersicht/u9) >> >>
+<< /Type /Annot /Subtype /Link /Rect [26 245 414 259] /Border [0 0 0] /A << /S /URI /URI (https://dasschloss.de/shops/tk-maxx/) >> >>
 endobj
 20 0 obj
-<< /Length 2801 >>
+<< /Type /Annot /Subtype /Link /Rect [26 231 414 245] /Border [0 0 0] /A << /S /URI /URI (https://www.sportscheck.com/filialen/?locale=de&storepath=berlin-steglitz) >> >>
+endobj
+21 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 217 414 231] /Border [0 0 0] /A << /S /URI /URI (https://www.globetrotter.de/filialen/berlin/) >> >>
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 203 414 217] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/de/verbindungen/linienuebersicht/u8) >> >>
+endobj
+23 0 obj
+<< /Type /Annot /Subtype /Link /Rect [26 189 414 203] /Border [0 0 0] /A << /S /URI /URI (https://www.bvg.de/en/connections/route-overview/u9) >> >>
+endobj
+24 0 obj
+<< /Length 3188 >>
 stream
 0.97 0.96 0.93 rg 0 0 440 700 re f
 0.09 0.30 0.25 rg 0 588 440 112 re f
 0.82 0.67 0.35 rg 0 584 440 4 re f
-BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 674 Tm (BERL\202N\223DE NOEL / 8 ARALIK 2026) Tj ET
-BT /F2 20 Tf 1 1 1 rg 1 0 0 1 26 649 Tm (\202ki ma\207aza, tek cadde) Tj ET
-BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 623 Tm (Steglitz | Ayakkab\210, mont ve s\210rt \206antas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (Schlo\214stra\214e \227 \204ematik yak\210nl\210k haritas\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 543 Tm (U9 metro SportScheck Globetrotter) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 523 Tm (No. 10 No. 20) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 503 Tm (Ayn\210 cadde; birka\206 dakikal\210k y\213r\213y\213\212 \(tahmini\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 483 Tm (SportScheck \227 Boulevard Berlin) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 469 Tm (Schlo\214stra\214e 10, 12163 Berlin) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 455 Tm (Sal\210 10.00\22020.00 | Tax Free: Global Blue) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 435 Tm (Globetrotter \227 Outdoor) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 421 Tm (Schlo\214stra\214e 20, 12163 Berlin) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 407 Tm (Sal\210 10.30\22019.00 | Mont, \206anta, ayakkab\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 387 Tm (G\211rd\213\207\213n Salomon fiyatlar\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 373 Tm (EXTEND GTX 87,99 \217 \227 X ULTRA 360 GTX) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 359 Tm (111,99 \217 / 120,99 \217 \(renge g\211re\).) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 345 Tm (\202nternet fiyat\210; numara ve \212ube sto\207u teyitsiz.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 325 Tm (U8 g\213zerg?h\210 U9 g\213zerg?h\210) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 305 Tm (\203neri: 16.00\223dan \211nce b\211lgede ol; Globetrotter 19.00\223da kapan\210r.) Tj ET
-BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 291 Tm (8 Aral\210k sefer de\207i\212iklikleri ve kesin s\213re hen\213z teyit edilmedi.) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 277 Tm (Resm? ma\207aza ve ileti\212im) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 261 Tm (Resm? ma\207aza ve stok sorgusu) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 245 Tm (\202ki ma\207aza aras\210nda y\213r\213y\213\212) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 229 Tm (U8 g\213zerg?h\210) Tj ET
-BT /F2 10 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 213 Tm (U9 g\213zerg?h\210) Tj ET
-0.77 0.80 0.76 RG 26 30 m 414 30 l S
-BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 16 Tm (BERLIN | WEB REHBERI) Tj ET
-BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 16 Tm (3) Tj ET
+BT /F2 9 Tf 0.91 0.81 0.56 rg 1 0 0 1 26 676 Tm (BERLIN | GUNCEL REHBER | 04.12.2026) Tj ET
+BT /F2 19 Tf 1 1 1 rg 1 0 0 1 26 650 Tm (\205\206 ma\207aza, tek cadde) Tj ET
+BT /F1 10 Tf 0.88 0.94 0.89 rg 1 0 0 1 26 624 Tm (TK Maxx > SportScheck > Globetrotter) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 563 Tm (1. TK Maxx \226 Schlo\214stra\214e 34, Das Schloss AVM, 10.00\21720.00. \203nce) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 549 Tm (mont ve \206anta f\210rsatlar\210na bak.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 528 Tm (2. SportScheck \226 Schlo\214stra\214e 10, Boulevard Berlin, 10.00\21720.00.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 514 Tm (Ana hedef Salomon ayakkab\210lar.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 493 Tm (3. Globetrotter \226 Schlo\214stra\214e 20, 10.30\21719.00. Eksik kalan mont,) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 479 Tm (\206anta veya ayakkab\210. \205\206 ma\207aza da ayn\210 caddede.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 458 Tm (G\211r\213len internet fiyatlar\210: Salomon EXTEND GTX 87,99 \216; X Ultra) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 444 Tm (360 GTX 111,99 \216 / 120,99 \216. Columbia mont i\206in g\211r\213len \211rnek) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 430 Tm (59,99 \216; yaln\210z S beden g\211sterilmi\212ti. 250 \216 al\210\212veri\212 hedefi) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 416 Tm (yaln\210zca referans; fiyat ve beden/numara stoklar\210 kesin de\207il.) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 395 Tm (\203nce f\210rsat av\210; ard\210ndan Salomon; eksikler i\206in Globetrotter. \205\206) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 381 Tm (ma\207aza d\210\212\210nda giyim al\210\212veri\212i planlanm\210yor. 8 Aral\210k'ta g\213ncel) Tj ET
+BT /F1 10.5 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 367 Tm (sefer ve stok bilgilerini kontrol et.) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 346 Tm (1. TK Maxx \226 34) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 332 Tm (2. SportScheck \226 10) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 318 Tm (3. Globetrotter \226 20) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 304 Tm (Otel > TK Maxx \(toplu ta\212\210ma\) >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 290 Tm (TK Maxx > SportScheck >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 276 Tm (SportScheck > Globetrotter >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 262 Tm (Globetrotter > otel >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 248 Tm (TK Maxx ma\207aza bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 234 Tm (SportScheck \212ube bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 220 Tm (Globetrotter \212ube bilgileri >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 206 Tm (BVG U8 >) Tj ET
+BT /F2 10.5 Tf 0.09 0.35 0.28 rg 1 0 0 1 26 192 Tm (BVG U9 >) Tj ET
+BT /F1 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 26 18 Tm (BERLIN | SEYAHAT REHBERI) Tj ET
+BT /F2 8 Tf 0.13 0.24 0.21 rg 1 0 0 1 400 18 Tm (2) Tj ET
 endstream
 endobj
-21 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 20 0 R /Annots [15 0 R 16 0 R 17 0 R 18 0 R 19 0 R] >>
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 440 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 24 0 R /Annots [12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R] >>
 endobj
 xref
-0 22
+0 26
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000129 00000 n 
-0000000910 00000 n 
-0000001390 00000 n 
-0000001875 00000 n 
-0000002050 00000 n 
-0000002376 00000 n 
-0000004408 00000 n 
-0000004566 00000 n 
-0000004895 00000 n 
-0000005224 00000 n 
-0000005371 00000 n 
-0000007895 00000 n 
-0000008064 00000 n 
-0000008251 00000 n 
-0000008409 00000 n 
-0000008702 00000 n 
-0000008869 00000 n 
-0000009036 00000 n 
-0000011889 00000 n 
+0000000123 00000 n 
+0000000850 00000 n 
+0000001293 00000 n 
+0000001741 00000 n 
+0000002073 00000 n 
+0000002374 00000 n 
+0000002678 00000 n 
+0000003013 00000 n 
+0000005104 00000 n 
+0000005276 00000 n 
+0000005492 00000 n 
+0000005710 00000 n 
+0000005929 00000 n 
+0000006262 00000 n 
+0000006564 00000 n 
+0000006869 00000 n 
+0000007205 00000 n 
+0000007355 00000 n 
+0000007542 00000 n 
+0000007700 00000 n 
+0000007868 00000 n 
+0000008033 00000 n 
+0000011273 00000 n 
 trailer
-<< /Size 22 /Root 1 0 R >>
+<< /Size 26 /Root 1 0 R >>
 startxref
-12072
+11505
 %%EOF
